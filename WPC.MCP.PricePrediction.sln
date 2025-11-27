@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11217.181 d18.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WPC.MCP.PricePrediction", "WPC.MCP.PricePrediction\WPC.MCP.PricePrediction.csproj", "{06214426-6402-737B-8C94-1411574488ED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{06214426-6402-737B-8C94-1411574488ED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{06214426-6402-737B-8C94-1411574488ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{06214426-6402-737B-8C94-1411574488ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{06214426-6402-737B-8C94-1411574488ED}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2D85A234-6CB3-4376-A667-2396FE6EB8B8}
+	EndGlobalSection
+EndGlobal
