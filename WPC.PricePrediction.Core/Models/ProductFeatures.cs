@@ -1,4 +1,4 @@
-﻿namespace WPC.MCP.PricePrediction
+﻿namespace WPC.PricePrediction.Core.Models
 {
     public class ProductFeatures
     {

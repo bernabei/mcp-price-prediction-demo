@@ -1,6 +1,6 @@
-﻿namespace WPC.MCP.PricePrediction
+﻿namespace WPC.PricePrediction.Core.Models
 {
-    public class PricePrediction
+    public class PricePredictionResponse
     {
         public double PredictedPrice { get; set; }
         public double ConfidenceScore { get; set; }

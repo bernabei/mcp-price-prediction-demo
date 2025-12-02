@@ -1,5 +1,7 @@
 ﻿using ModelContextProtocol.Server;
 using System.ComponentModel;
+using WPC.PricePrediction.Core;
+using WPC.PricePrediction.Core.Models;
 
 namespace WPC.MCP.PricePrediction
 {
@@ -7,8 +9,8 @@ namespace WPC.MCP.PricePrediction
     public static class PricePredictionTool
     {
         [McpServerTool, Description("Predice il prezzo di vendita ottimale per un prodotto basandosi su caratteristiche come categoria, condizione, età, brand e domanda di mercato. Fornisce una stima con range di confidenza e strategia consigliata.")]
-        public static async Task<PricePrediction> GetPricePrediction(
-            IPricePredictionEngine pricePredictionEngine,
+        public static async Task<PricePredictionResponse> GetPricePrediction(
+            IPricePredictionService pricePredictionEngine,
             [Description("Categoria del prodotto (electronics, clothing, furniture, books, toys, sports)")]
             string category, //@enum = new[] { "electronics", "clothing", "furniture", "books", "toys", "sports" }
             [Description("Prezzo originale di acquisto (opzionale)")]

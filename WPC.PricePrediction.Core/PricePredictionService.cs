@@ -1,6 +1,9 @@
-﻿namespace WPC.MCP.PricePrediction
+﻿using WPC.PricePrediction.Core;
+using WPC.PricePrediction.Core.Models;
+
+namespace WPC.MCP.PricePrediction
 {
-    public class PricePredictionEngine : IPricePredictionEngine
+    public class PricePredictionService : IPricePredictionService
     {
         // Coefficienti del modello (semplificato per demo)
         private static readonly Dictionary<string, double> CategoryMultipliers = new()
@@ -31,7 +34,7 @@
             { "generic", 0.9 }
         };
 
-        public Task<PricePrediction> PredictPrice(ProductFeatures features)
+        public Task<PricePredictionResponse> PredictPrice(ProductFeatures features)
         {
             var factors = new List<string>();
             double basePrice = features.OriginalPrice.HasValue ? Convert.ToDouble(features.OriginalPrice.Value) : 100.0;
@@ -100,7 +103,7 @@
             // Strategia consigliata
             string strategy = DetermineStrategy(predictedPrice, features);
 
-            var pricePrediction = new PricePrediction
+            var pricePrediction = new PricePredictionResponse
             {
                 PredictedPrice = Math.Round(predictedPrice, 2),
                 ConfidenceScore = Math.Round(confidence, 2),
