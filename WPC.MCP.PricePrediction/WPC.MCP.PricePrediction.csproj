@@ -8,11 +8,28 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Remove="appSettings.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="appSettings.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
     <PackageReference Include="ModelContextProtocol.AspNetCore" Version="0.4.1-preview.1" />
   </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\WPC.PricePrediction.Core\WPC.PricePrediction.Core.csproj" />
+    <ProjectReference Include="..\WPC.PricePrediction.Dataverse\WPC.PricePrediction.Dataverse.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="appSettings.local.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
   </ItemGroup>
 
 

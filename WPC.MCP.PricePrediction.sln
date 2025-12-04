@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WPC.PricePrediction.Tests",
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WPC.PricePrediction.Core", "WPC.PricePrediction.Core\WPC.PricePrediction.Core.csproj", "{50B4D2C7-CB28-4D31-A715-56D7D5EAF04D}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WPC.PricePrediction.Dataverse", "WPC.PricePrediction.Dataverse\WPC.PricePrediction.Dataverse.csproj", "{65D73F9C-ED16-E508-EEBD-4129B03C3C97}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -55,6 +57,18 @@ Global
 		{50B4D2C7-CB28-4D31-A715-56D7D5EAF04D}.Release|x64.Build.0 = Release|Any CPU
 		{50B4D2C7-CB28-4D31-A715-56D7D5EAF04D}.Release|x86.ActiveCfg = Release|Any CPU
 		{50B4D2C7-CB28-4D31-A715-56D7D5EAF04D}.Release|x86.Build.0 = Release|Any CPU
+		{65D73F9C-ED16-E508-EEBD-4129B03C3C97}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65D73F9C-ED16-E508-EEBD-4129B03C3C97}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{65D73F9C-ED16-E508-EEBD-4129B03C3C97}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{65D73F9C-ED16-E508-EEBD-4129B03C3C97}.Debug|x64.Build.0 = Debug|Any CPU
+		{65D73F9C-ED16-E508-EEBD-4129B03C3C97}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{65D73F9C-ED16-E508-EEBD-4129B03C3C97}.Debug|x86.Build.0 = Debug|Any CPU
+		{65D73F9C-ED16-E508-EEBD-4129B03C3C97}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{65D73F9C-ED16-E508-EEBD-4129B03C3C97}.Release|Any CPU.Build.0 = Release|Any CPU
+		{65D73F9C-ED16-E508-EEBD-4129B03C3C97}.Release|x64.ActiveCfg = Release|Any CPU
+		{65D73F9C-ED16-E508-EEBD-4129B03C3C97}.Release|x64.Build.0 = Release|Any CPU
+		{65D73F9C-ED16-E508-EEBD-4129B03C3C97}.Release|x86.ActiveCfg = Release|Any CPU
+		{65D73F9C-ED16-E508-EEBD-4129B03C3C97}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
